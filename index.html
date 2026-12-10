@@ -1,0 +1,577 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Strength Code — 12-Week Muscle System</title>
+<meta name="description" content="A 104-page, evidence-based muscle-building guide: a 12-week program (3, 4 or 5 days), 40+ exercise breakdowns, step-by-step macro math and 5 printable trackers.">
+<meta property="og:title" content="The Strength Code — Train with a plan. Understand the why.">
+<meta property="og:description" content="104 pages · 12-week program · 40+ exercises · nutrition math · printable trackers. Instant PDF.">
+<meta property="og:image" content="assets/gumroad-cover-1280x720.png">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:TSCHead;src:url(assets/fonts/OswaldS-500.ttf);font-weight:500;font-display:swap}
+@font-face{font-family:TSCHead;src:url(assets/fonts/OswaldS-600.ttf);font-weight:600;font-display:swap}
+@font-face{font-family:TSCHead;src:url(assets/fonts/OswaldS-700.ttf);font-weight:700;font-display:swap}
+@font-face{font-family:TSCBody;src:url(assets/fonts/InterS-400.ttf);font-weight:400;font-display:swap}
+@font-face{font-family:TSCBody;src:url(assets/fonts/InterS-500.ttf);font-weight:500;font-display:swap}
+@font-face{font-family:TSCBody;src:url(assets/fonts/InterS-600.ttf);font-weight:600;font-display:swap}
+:root{--bg:#0b0b0b;--bg2:#141414;--bg3:#1b1b1b;--line:#262626;--text:#f2efe8;--muted:#a9a49a;--dim:#6f6b64;--gold:#e9a83b;--gold2:#ffc461;--red:#e5534b}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 17px/1.6 TSCBody,Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:TSCHead,Oswald,Impact,sans-serif;text-transform:uppercase;line-height:1;letter-spacing:.01em;font-weight:700}
+h2{font-size:clamp(36px,5.4vw,60px);margin-bottom:18px}
+h2 em,h1 em{font-style:normal;color:var(--gold)}
+.eyebrow{font:600 13px/1 TSCBody,Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:18px;display:flex;align-items:center;gap:12px}
+.eyebrow:before{content:"";width:32px;height:3px;background:var(--gold);flex:none}
+.center{text-align:center}.center .eyebrow{justify-content:center}.center .lead{margin-left:auto;margin-right:auto}
+.lead{color:var(--muted);font-size:19px;max-width:640px}
+section{padding:110px 0;position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;background:linear-gradient(180deg,var(--gold2),var(--gold));color:#121212;font:700 19px/1 TSCHead,Oswald,sans-serif;letter-spacing:.07em;text-transform:uppercase;padding:21px 34px;border-radius:8px;text-decoration:none;transition:transform .18s,box-shadow .18s;box-shadow:0 14px 40px -12px rgba(233,168,59,.75),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 20px 50px -12px rgba(233,168,59,.9),inset 0 1px 0 rgba(255,255,255,.4)}
+.btn .arr{transition:transform .18s}.btn:hover .arr{transform:translateX(4px)}
+.note{color:var(--muted);font-size:14px;margin-top:14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.note svg{flex:none}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}.d4{transition-delay:.32s}.d5{transition-delay:.4s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.marquee .track{animation:none}.float{animation:none!important}}
+
+/* nav */
+nav{position:fixed;top:0;left:0;right:0;z-index:40;transition:background .3s,border-color .3s;border-bottom:1px solid transparent}
+nav.solid{background:rgba(11,11,11,.85);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-color:var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:70px}
+.logo{font:700 21px TSCHead,Oswald,sans-serif;letter-spacing:.05em;text-transform:uppercase;text-decoration:none}
+.logo b{color:var(--gold);font-weight:700}
+.links{display:flex;gap:28px;align-items:center}
+.links a{text-decoration:none;color:var(--muted);font-size:15px;font-weight:500}
+.links a:hover{color:var(--text)}
+.links .btn{padding:12px 20px;font-size:15px;color:#121212;box-shadow:none}
+
+/* hero */
+.hero{min-height:100vh;padding:130px 0 80px;display:flex;align-items:center;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(800px 600px at 74% 46%,rgba(233,168,59,.16),transparent 65%),radial-gradient(600px 400px at 10% 90%,rgba(233,168,59,.05),transparent 70%)}
+.hero:after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);background-size:64px 64px;mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 75%);-webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 20%,transparent 75%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.02fr 1fr;gap:40px;align-items:center;position:relative;z-index:1;width:100%}
+.hero h1{font-size:clamp(64px,9.6vw,128px);line-height:.92;margin-bottom:26px}
+.hero h1 span{display:block}
+.hero .tag{font:500 clamp(21px,2.3vw,27px)/1.35 TSCBody,Inter,sans-serif;margin-bottom:30px;color:#e6e1d6}
+.hero .tag b{color:var(--gold);font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:34px;list-style:none}
+.chips li{border:1px solid var(--line);background:rgba(20,20,20,.7);padding:9px 15px;border-radius:40px;font-size:14px;color:var(--muted)}
+.chips b{color:var(--text);font-weight:600}
+.buyrow{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.price{line-height:1}
+.price strong{font:700 50px TSCHead,Oswald,sans-serif;display:block}
+.price span{color:var(--muted);font-size:14px}
+.visual{position:relative;height:620px}
+.visual .glow{position:absolute;left:50%;top:52%;width:520px;height:520px;transform:translate(-50%,-50%);background:radial-gradient(circle,rgba(233,168,59,.35),transparent 62%);filter:blur(30px)}
+.visual .tablet{position:absolute;right:-10px;top:70px;width:62%;opacity:.95;transform:rotate(4deg)}
+.visual .book{position:absolute;left:0;top:30px;width:86%;filter:drop-shadow(0 50px 60px rgba(0,0,0,.8))}
+.float{animation:float 7s ease-in-out infinite}
+.float.slow{animation-duration:9s;animation-delay:-2s}
+@keyframes float{50%{transform:translateY(-14px)}}
+.visual .tablet.float{animation-name:float2}
+@keyframes float2{0%,100%{transform:rotate(4deg)}50%{transform:rotate(4deg) translateY(-10px)}}
+.badge{position:absolute;background:rgba(18,18,18,.92);border:1px solid #3a2f1c;border-radius:12px;padding:12px 16px;display:flex;gap:12px;align-items:center;backdrop-filter:blur(6px);box-shadow:0 20px 40px -10px rgba(0,0,0,.7);z-index:2}
+.badge b{font:700 26px TSCHead,Oswald,sans-serif;color:var(--gold);line-height:1}
+.badge span{font-size:13px;color:var(--muted);line-height:1.3}
+.badge.b1{left:-6px;bottom:96px}.badge.b2{right:6px;top:22px}.badge.b3{right:30px;bottom:40px}
+
+/* marquee */
+.marquee{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#0f0f0f;overflow:hidden;padding:20px 0}
+.marquee .track{display:flex;gap:48px;width:max-content;animation:scroll 38s linear infinite}
+.marquee span{font:600 20px TSCHead,Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#cfc9bd;white-space:nowrap;display:flex;align-items:center;gap:48px}
+.marquee span:after{content:"✦";color:var(--gold);font-size:14px}
+@keyframes scroll{to{transform:translateX(-50%)}}
+
+/* problem */
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:50px}
+.vs .col{border-radius:14px;padding:34px;border:1px solid var(--line);background:var(--bg2)}
+.vs .col.good{background:linear-gradient(160deg,#20190d,#141414 60%);border-color:#4a3a1f}
+.vs h3{font-size:24px;margin-bottom:20px;display:flex;align-items:center;gap:12px}
+.vs ul{list-style:none}
+.vs li{padding:13px 0;border-top:1px solid rgba(255,255,255,.06);display:flex;gap:14px;color:#d9d4c9}
+.vs li:before{content:"✕";color:var(--red);font-weight:700;flex:none;width:18px}
+.vs .good li:before{content:"✓";color:var(--gold)}
+.vs .bad li{color:var(--muted)}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(5,1fr);border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--bg2)}
+.stats div{padding:34px 18px;text-align:center;border-right:1px solid var(--line)}
+.stats div:last-child{border:0}
+.stats b{display:block;font:700 clamp(40px,5vw,60px)/1 TSCHead,Oswald,sans-serif;color:var(--gold);margin-bottom:8px}
+.stats span{color:var(--muted);font-size:14px;text-transform:uppercase;letter-spacing:.1em;font-weight:600}
+
+/* gallery */
+.gal{display:grid;grid-template-columns:repeat(6,1fr);gap:18px;margin-top:50px}
+.gal figure{grid-column:span 2;position:relative;border-radius:12px;overflow:hidden;border:1px solid var(--line);cursor:zoom-in;background:#0e0e0e;transition:transform .3s,border-color .3s}
+.gal figure:nth-child(1),.gal figure:nth-child(2){grid-column:span 3}
+.gal figure:hover{transform:translateY(-4px);border-color:#4a3a1f}
+.gal img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.gal figcaption{position:absolute;right:12px;bottom:12px;background:rgba(0,0,0,.75);font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:6px;color:#ddd}
+
+/* chapters */
+.toc{display:grid;grid-template-columns:1fr 1fr;gap:0 48px;margin-top:46px;counter-reset:c}
+.toc li{list-style:none;display:grid;grid-template-columns:54px 1fr auto;align-items:baseline;gap:10px;padding:17px 0;border-bottom:1px solid var(--line)}
+.toc .n{font:700 22px TSCHead,Oswald,sans-serif;color:var(--gold)}
+.toc .t{font-weight:600}
+.toc .t small{display:block;font-weight:400;color:var(--muted);font-size:14px;margin-top:2px}
+.toc .p{color:var(--dim);font-size:13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+/* program */
+.timeline{display:grid;grid-template-columns:5fr 1.2fr 5fr 1.2fr;gap:8px;margin:46px 0 28px}
+.phase{padding:24px 20px;border-radius:10px;background:var(--bg2);border:1px solid var(--line);position:relative;overflow:hidden}
+.phase.main{background:linear-gradient(160deg,#20190d,#141414 70%);border-color:#4a3a1f}
+.phase.d{border-style:dashed;text-align:center;padding:24px 8px;background:transparent}
+.phase b{display:block;font:700 22px TSCHead,Oswald,sans-serif;text-transform:uppercase;margin-bottom:4px}
+.phase.main b{color:var(--gold)}
+.phase small{color:var(--muted);font-size:14px}
+.prog{display:grid;grid-template-columns:1fr 1.4fr;gap:28px;align-items:start}
+.days{display:grid;gap:12px}
+.days div{border:1px solid var(--line);border-radius:10px;padding:18px 22px;display:flex;align-items:center;gap:18px;background:var(--bg2)}
+.days div.on{border-color:#4a3a1f;background:linear-gradient(90deg,#20190d,#141414)}
+.days b{font:700 44px/1 TSCHead,Oswald,sans-serif;color:var(--gold);width:34px}
+.days strong{display:block;font-weight:600}
+.days span{color:var(--muted);font-size:14px}
+.sheet{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:#101010}
+.sheet header{display:flex;justify-content:space-between;align-items:center;padding:16px 20px;border-bottom:1px solid var(--line)}
+.sheet header b{font:700 20px TSCHead,Oswald,sans-serif;text-transform:uppercase}
+.sheet header span{font-size:12px;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.tbl{overflow-x:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;min-width:520px}
+th{font:600 12px TSCHead,Oswald,sans-serif;letter-spacing:.1em;color:var(--gold);text-align:left;padding:11px 14px;border-bottom:2px solid var(--gold);background:#17130c}
+td{padding:11px 14px;border-bottom:1px solid #1f1f1f;color:#d9d4c9}
+td.c,th.c{text-align:center}
+td.log{color:#3a3a3a}
+tr:nth-child(even) td{background:#131313}
+
+/* calculator */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:0;border:1px solid #4a3a1f;border-radius:16px;overflow:hidden;margin-top:46px;background:var(--bg2)}
+.calc form{padding:34px;display:grid;gap:18px}
+.seg{display:flex;background:#0e0e0e;border:1px solid var(--line);border-radius:10px;padding:4px;gap:4px}
+.seg label{flex:1;text-align:center;cursor:pointer}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:block;padding:10px 6px;border-radius:7px;font-size:14px;font-weight:600;color:var(--muted);transition:background .2s,color .2s}
+.seg input:checked+span{background:var(--gold);color:#121212}
+.seg input:focus-visible+span{outline:2px solid var(--gold2);outline-offset:2px}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.fld label{display:block;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.fld input,.fld select{width:100%;background:#0e0e0e;border:1px solid var(--line);border-radius:8px;color:var(--text);font:500 17px TSCBody,Inter,sans-serif;padding:12px 12px}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--gold)}
+.out{padding:34px;background:radial-gradient(500px 300px at 70% 0%,rgba(233,168,59,.14),transparent 70%),#111;display:flex;flex-direction:column;justify-content:center;border-left:1px solid #4a3a1f}
+.out .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600}
+.out .big{font:700 clamp(54px,7vw,84px)/1 TSCHead,Oswald,sans-serif;color:var(--gold);margin:8px 0 4px}
+.out .big small{font-size:24px;color:var(--muted);margin-left:6px}
+.macros{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:22px 0}
+.macros div{background:#0b0b0b;border:1px solid var(--line);border-radius:10px;padding:14px}
+.macros b{font:700 28px TSCHead,Oswald,sans-serif;display:block}
+.macros span{font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:.1em}
+.bar3{display:flex;height:8px;border-radius:8px;overflow:hidden;margin-bottom:18px;background:#222}
+.bar3 i{display:block;transition:width .4s}
+.out p{color:var(--muted);font-size:14px}
+
+/* who */
+.who{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:46px}
+.who div{background:var(--bg2);border:1px solid var(--line);border-radius:12px;padding:28px 24px;transition:border-color .3s,transform .3s}
+.who div:hover{border-color:#4a3a1f;transform:translateY(-4px)}
+.who .ic{width:46px;height:46px;border-radius:10px;background:#20190d;border:1px solid #4a3a1f;display:grid;place-items:center;margin-bottom:18px;color:var(--gold)}
+.who h3{font-size:22px;margin-bottom:8px}
+.who p{color:var(--muted);font-size:15px}
+
+/* offer */
+.offer{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:linear-gradient(150deg,#1d170c,#121212 55%);border:1px solid #4a3a1f;border-radius:20px;padding:54px;position:relative;overflow:hidden}
+.offer:before{content:"";position:absolute;right:-120px;top:-120px;width:380px;height:380px;background:radial-gradient(circle,rgba(233,168,59,.25),transparent 65%)}
+.offer ul{list-style:none;margin:24px 0 30px}
+.offer li{display:flex;gap:14px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06)}
+.offer li:before{content:"✓";color:var(--gold);font-weight:700}
+.offer .price strong{font-size:64px}
+.offer img{position:relative;filter:drop-shadow(0 40px 50px rgba(0,0,0,.7))}
+
+/* faq */
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:600;font-size:19px;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:24px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--gold);font:500 30px/1 TSCHead,Oswald,sans-serif;transition:transform .25s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{color:var(--muted);padding:0 0 24px;max-width:740px}
+
+/* final */
+.final{padding:130px 0 120px;overflow:hidden}
+.final:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 420px at 50% 100%,rgba(233,168,59,.18),transparent 70%)}
+.final .wrap{position:relative}
+.final h2{font-size:clamp(46px,8vw,96px)}
+footer{padding:40px 0 120px;color:var(--dim);font-size:13px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap}
+footer p{max-width:640px}
+
+/* mobile buy bar */
+.mbar{position:fixed;left:0;right:0;bottom:0;z-index:45;background:rgba(14,14,14,.96);backdrop-filter:blur(10px);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:none;align-items:center;justify-content:space-between;gap:12px;transform:translateY(110%);transition:transform .3s}
+.mbar.show{transform:none}
+.mbar strong{font:700 24px TSCHead,Oswald,sans-serif;display:block;line-height:1}
+.mbar small{color:var(--muted);font-size:12px}
+.mbar .btn{padding:15px 22px;font-size:16px}
+
+/* lightbox */
+.lb{position:fixed;inset:0;background:rgba(0,0,0,.94);display:none;align-items:center;justify-content:center;z-index:60;padding:24px;cursor:zoom-out}
+.lb.on{display:flex}
+.lb img{max-height:92vh;width:auto;border-radius:6px;box-shadow:0 30px 80px #000}
+.lb button{position:absolute;top:18px;right:22px;background:none;border:0;color:#fff;font-size:34px;cursor:pointer}
+
+@media (max-width:980px){
+  .hero .wrap,.prog,.calc,.offer{grid-template-columns:1fr}
+  .hero{min-height:auto;padding-top:100px}
+  .visual{height:440px;order:-1;max-width:520px;margin:0 auto;width:100%}
+  .visual .glow{width:380px;height:380px}
+  .stats{grid-template-columns:repeat(3,1fr)}
+  .stats div:nth-child(3){border-right:0}
+  .stats div:nth-child(-n+3){border-bottom:1px solid var(--line)}
+  .who{grid-template-columns:1fr 1fr}
+  .toc{grid-template-columns:1fr}
+  .out{border-left:0;border-top:1px solid #4a3a1f}
+  .links a:not(.btn){display:none}
+  section{padding:84px 0}
+  .offer{padding:36px}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .wrap{padding:0 16px}
+  .visual{height:340px}
+  .badge{padding:9px 12px}.badge b{font-size:20px}.badge span{font-size:11px}
+  .badge.b3{display:none}
+  .vs,.who{grid-template-columns:1fr}
+  .stats{grid-template-columns:1fr 1fr}
+  .stats div{border-right:1px solid var(--line)!important;border-bottom:1px solid var(--line)}
+  .stats div:nth-child(2n){border-right:0!important}
+  .stats div:last-child{grid-column:span 2;border-bottom:0}
+  .gal{grid-template-columns:1fr}
+  .gal figure,.gal figure:nth-child(1),.gal figure:nth-child(2){grid-column:auto}
+  .timeline{grid-template-columns:1fr}
+  .phase.d{text-align:left;padding:16px 20px}
+  .row{grid-template-columns:1fr 1fr}
+  .row .fld:last-child{grid-column:span 2}
+  .calc form,.out{padding:24px}
+  .links .btn{display:none}
+  .mbar{display:flex}
+  .buyrow .btn,.final .btn,.offer .btn{width:100%}
+  .offer{padding:26px}
+  .vs .col{padding:24px}
+}
+</style>
+</head>
+<body>
+
+<nav id="nav"><div class="wrap">
+  <a class="logo" href="#top">The <b>Strength</b> Code</a>
+  <div class="links">
+    <a href="#inside">Inside</a><a href="#program">Program</a><a href="#calc">Macro calculator</a><a href="#faq">FAQ</a>
+    <a class="btn" href="https://gumroad.com/checkout?product=cqoqg&amp;quantity=1">Get it · $29.99</a>
+  </div>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+  <div>
+    <div class="eyebrow rv">Warrior / The evidence-based muscle system</div>
+    <h1 class="rv d1"><span>The</span><span><em>Strength</em></span><span>Code</span></h1>
+    <p class="tag rv d2">Train with a plan. <b>Understand the why.</b><br>A 12-week program for building real muscle.</p>
+    <ul class="chips rv d3">
+      <li><b>104</b> pages</li><li><b>12-week</b> program</li><li><b>40+</b> exercises</li><li><b>5</b> printable trackers</li>
+    </ul>
+    <div class="buyrow rv d4">
+      <a class="btn buy" href="https://gumroad.com/checkout?product=cqoqg&amp;quantity=1">Get The Strength Code <span class="arr">→</span></a>
+      <div class="price"><strong>$29.99</strong><span>One-time · instant PDF</span></div>
+    </div>
+    <p class="note rv d5"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Secure checkout by Gumroad · Read on phone, tablet or computer</p>
+  </div>
+  <div class="visual rv d2" aria-hidden="true">
+    <div class="glow"></div>
+    <img class="tablet float slow" src="assets/tablet_620x720.png" alt="">
+    <img class="book float" src="assets/book_760x720.png" alt="">
+    <div class="badge b1 float slow"><b>12</b><span>week<br>program</span></div>
+    <div class="badge b2 float"><b>40+</b><span>exercise<br>breakdowns</span></div>
+    <div class="badge b3 float slow"><b>22</b><span>published<br>references</span></div>
+  </div>
+</div></header>
+
+<div class="marquee" aria-hidden="true"><div class="track">
+  <span>12-week program</span><span>40+ exercises</span><span>Macro math</span><span>Meal plans</span><span>Printable trackers</span><span>Deloads & plateaus</span><span>Supplements ranked</span><span>3, 4 or 5 days</span>
+  <span>12-week program</span><span>40+ exercises</span><span>Macro math</span><span>Meal plans</span><span>Printable trackers</span><span>Deloads & plateaus</span><span>Supplements ranked</span><span>3, 4 or 5 days</span>
+</div></div>
+
+<section><div class="wrap">
+  <div class="center">
+    <div class="eyebrow rv">Why most people stall</div>
+    <h2 class="rv d1">Effort isn't the problem.<br><em>No plan</em> is.</h2>
+    <p class="lead rv d2">Most people don't fail in the gym because they're lazy. They fail because nothing they do adds up to a system.</p>
+  </div>
+  <div class="vs">
+    <div class="col bad rv d1">
+      <h3>Without a plan</h3>
+      <ul>
+        <li>Random workouts, changed every few weeks</li>
+        <li>No log, so no idea if you're getting stronger</li>
+        <li>Guessing how much to eat, then wondering why nothing changes</li>
+        <li>Training through plateaus until you get hurt or quit</li>
+      </ul>
+    </div>
+    <div class="col good rv d2">
+      <h3>With The Strength Code</h3>
+      <ul>
+        <li>Every session written out: sets, reps, effort and rest</li>
+        <li>A clear rule for when to add weight or reps</li>
+        <li>Your own calories and macros, calculated step by step</li>
+        <li>Planned deloads, so you recover and keep progressing</li>
+      </ul>
+    </div>
+  </div>
+</div></section>
+
+<div class="wrap"><div class="stats rv">
+  <div><b data-n="104">104</b><span>Pages</span></div>
+  <div><b data-n="12">12</b><span>Weeks</span></div>
+  <div><b data-n="40" data-s="+">40+</b><span>Exercises</span></div>
+  <div><b data-n="22">22</b><span>Studies cited</span></div>
+  <div><b data-n="5">5</b><span>Trackers</span></div>
+</div></div>
+
+<section id="look"><div class="wrap">
+  <div class="eyebrow rv">Look inside</div>
+  <h2 class="rv d1">Real pages. <em>Real detail.</em></h2>
+  <p class="lead rv d2">No filler, no recycled blog posts. Tap any page to see it full size.</p>
+  <div class="gal">
+    <figure class="rv d1" data-full="assets/preview-02-program-week02-p052.png"><img loading="lazy" src="assets/03-12-week-program.png" alt="Week 2 of the 12-week program: every exercise with sets, reps, RIR and rest" width="1280" height="720"><figcaption>p.52 · Program</figcaption></figure>
+    <figure class="rv d2" data-full="assets/preview-01-exercise-bench-p026.png"><img loading="lazy" src="assets/02-exercise-library.png" alt="Exercise card for the barbell bench press with setup, cues, mistakes and swaps" width="1280" height="720"><figcaption>p.26 · Exercise library</figcaption></figure>
+    <figure class="rv d1" data-full="assets/preview-03-nutrition-math-p071.png"><img loading="lazy" src="assets/04-nutrition-math.png" alt="Worked calorie and macro calculation" width="1280" height="720"><figcaption>p.71 · Nutrition</figcaption></figure>
+    <figure class="rv d2" data-full="assets/preview-04-meal-plan-p079.png"><img loading="lazy" src="assets/05-meal-plans.png" alt="Food tables and a sample bulking day" width="1280" height="720"><figcaption>p.79 · Meal plans</figcaption></figure>
+    <figure class="rv d3" data-full="assets/preview-05-progress-tracker-p101.png"><img loading="lazy" src="assets/06-printable-trackers.png" alt="Printable 12-week progress tracker" width="1280" height="720"><figcaption>p.101 · Trackers</figcaption></figure>
+  </div>
+</div></section>
+
+<section id="inside" style="background:#0e0e0e;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <div class="eyebrow rv">What's inside</div>
+  <h2 class="rv d1">14 chapters. <em>Zero fluff.</em></h2>
+  <p class="lead rv d2">Start with the one-page Quick-Start today. Read the rest as you train.</p>
+  <ol class="toc">
+    <li class="rv"><span class="n">00</span><span class="t">Quick-Start<small>The whole system on one page</small></span><span class="p">p. 4</span></li>
+    <li class="rv"><span class="n">01</span><span class="t">How Muscle Grows<small>Tension, volume and what really drives growth</small></span><span class="p">p. 7</span></li>
+    <li class="rv"><span class="n">02</span><span class="t">Training Fundamentals<small>Volume, effort (RIR), load, frequency, rest</small></span><span class="p">p. 12</span></li>
+    <li class="rv"><span class="n">03</span><span class="t">Warm-Up, Mobility & Injury Prevention<small>A 10-minute warm-up that keeps you training</small></span><span class="p">p. 19</span></li>
+    <li class="rv"><span class="n">04</span><span class="t">The Exercise Library<small>40+ movements with photo, cues, mistakes, swaps</small></span><span class="p">p. 24</span></li>
+    <li class="rv"><span class="n">05</span><span class="t">Designing Your Program<small>Splits and weekly set targets</small></span><span class="p">p. 45</span></li>
+    <li class="rv"><span class="n">06</span><span class="t">The 12-Week Program<small>A table for every week</small></span><span class="p">p. 49</span></li>
+    <li class="rv"><span class="n">07</span><span class="t">Progression, Plateaus & Deloads<small>What to do when you stall</small></span><span class="p">p. 64</span></li>
+    <li class="rv"><span class="n">08</span><span class="t">Nutrition for Muscle<small>Calories and macros, step by step</small></span><span class="p">p. 68</span></li>
+    <li class="rv"><span class="n">09</span><span class="t">Bulking, Cutting & Recomp<small>Pick the right phase for your body</small></span><span class="p">p. 73</span></li>
+    <li class="rv"><span class="n">10</span><span class="t">Meal Plans & Food Choices<small>Sample days, food tables, meal prep</small></span><span class="p">p. 77</span></li>
+    <li class="rv"><span class="n">11</span><span class="t">Supplements<small>Ranked: works, optional, skip</small></span><span class="p">p. 82</span></li>
+    <li class="rv"><span class="n">12</span><span class="t">Recovery & Sleep<small>The growth happens after the gym</small></span><span class="p">p. 85</span></li>
+    <li class="rv"><span class="n">13</span><span class="t">Advanced Techniques<small>When and how to use them</small></span><span class="p">p. 88</span></li>
+    <li class="rv"><span class="n">14</span><span class="t">Maintaining Muscle for Life<small>Keep what you built</small></span><span class="p">p. 91</span></li>
+    <li class="rv"><span class="n">+</span><span class="t">FAQ, Glossary, References & 5 Trackers<small>22 published references, printable logs</small></span><span class="p">p. 94</span></li>
+  </ol>
+</div></section>
+
+<section id="program"><div class="wrap">
+  <div class="eyebrow rv">The 12-week program</div>
+  <h2 class="rv d1">Two blocks. <em>Beat your numbers.</em></h2>
+  <p class="lead rv d2">Every session tells you exactly what to do. You just show up, lift and log.</p>
+  <div class="timeline">
+    <div class="phase main rv d1"><b>Weeks 1–5 · Foundation</b><small>Learn the lifts and build baseline loads</small></div>
+    <div class="phase d rv d2"><b>W6</b><small>Deload</small></div>
+    <div class="phase main rv d3"><b>Weeks 7–11 · Overload</b><small>Heavier compounds, more volume</small></div>
+    <div class="phase d rv d4"><b>W12</b><small>Deload & test</small></div>
+  </div>
+  <div class="prog">
+    <div class="days">
+      <div class="rv d1"><b>3</b><p><strong>Full body</strong><span>For busy weeks</span></p></div>
+      <div class="on rv d2"><b>4</b><p><strong>Upper / Lower · main plan</strong><span>A table for every week</span></p></div>
+      <div class="rv d3"><b>5</b><p><strong>Upper / Lower + Push / Pull / Legs</strong><span>For more time and volume</span></p></div>
+    </div>
+    <div class="sheet rv d2">
+      <header><b>Week 02 · Day 1 · Upper A</b><span>Sample from p.52</span></header>
+      <div class="tbl"><table>
+        <thead><tr><th>Exercise</th><th class="c">Sets</th><th class="c">Reps</th><th class="c">RIR</th><th class="c">Rest</th><th>Load used</th></tr></thead>
+        <tbody>
+          <tr><td>Barbell Bench Press</td><td class="c">3</td><td class="c">6–10</td><td class="c">2</td><td class="c">2–3 min</td><td class="log">_____</td></tr>
+          <tr><td>Chest-Supported or Barbell Row</td><td class="c">3</td><td class="c">8–10</td><td class="c">2</td><td class="c">2–3 min</td><td class="log">_____</td></tr>
+          <tr><td>Seated Dumbbell Shoulder Press</td><td class="c">3</td><td class="c">8–12</td><td class="c">2</td><td class="c">2 min</td><td class="log">_____</td></tr>
+          <tr><td>Lat Pulldown</td><td class="c">3</td><td class="c">8–12</td><td class="c">2</td><td class="c">2 min</td><td class="log">_____</td></tr>
+          <tr><td>Cable Lateral Raise</td><td class="c">2</td><td class="c">12–15</td><td class="c">1</td><td class="c">60–90 s</td><td class="log">_____</td></tr>
+          <tr><td>Overhead Cable Triceps Ext.</td><td class="c">2</td><td class="c">10–15</td><td class="c">1</td><td class="c">60–90 s</td><td class="log">_____</td></tr>
+          <tr><td>Incline Dumbbell Curl</td><td class="c">2</td><td class="c">10–15</td><td class="c">1</td><td class="c">60–90 s</td><td class="log">_____</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="calc" style="background:#0e0e0e;border-top:1px solid var(--line);border-bottom:1px solid var(--line)"><div class="wrap">
+  <div class="center">
+    <div class="eyebrow rv">Try the book's method</div>
+    <h2 class="rv d1">What should <em>you</em> eat?</h2>
+    <p class="lead rv d2">This is the exact calorie and macro method from Chapter 8, in 10 seconds. The book shows you how to adjust it week by week.</p>
+  </div>
+  <div class="calc rv d2">
+    <form id="cf" onsubmit="return false">
+      <div class="seg" role="radiogroup" aria-label="Goal">
+        <label><input type="radio" name="goal" value="bulk" checked><span>Build muscle</span></label>
+        <label><input type="radio" name="goal" value="recomp"><span>Recomp</span></label>
+        <label><input type="radio" name="goal" value="cut"><span>Lose fat</span></label>
+      </div>
+      <div class="seg" role="radiogroup" aria-label="Sex">
+        <label><input type="radio" name="sex" value="m" checked><span>Man</span></label>
+        <label><input type="radio" name="sex" value="f"><span>Woman</span></label>
+      </div>
+      <div class="seg" role="radiogroup" aria-label="Units">
+        <label><input type="radio" name="u" value="imp" checked><span>lb / ft-in</span></label>
+        <label><input type="radio" name="u" value="met"><span>kg / cm</span></label>
+      </div>
+      <div class="row">
+        <div class="fld"><label for="age">Age</label><input id="age" type="number" inputmode="numeric" min="16" max="80" value="25"></div>
+        <div class="fld"><label for="w" id="wl">Weight (lb)</label><input id="w" type="number" inputmode="decimal" min="30" max="500" value="170"></div>
+        <div class="fld" id="hmet" hidden><label for="hcm">Height (cm)</label><input id="hcm" type="number" inputmode="numeric" min="120" max="230" value="178"></div>
+        <div class="fld" id="himp"><label for="hft">Height (ft / in)</label><div style="display:flex;gap:6px"><input id="hft" type="number" inputmode="numeric" min="4" max="7" value="5" aria-label="feet"><input id="hin" type="number" inputmode="numeric" min="0" max="11" value="10" aria-label="inches"></div></div>
+      </div>
+      <div class="fld"><label for="act">Activity</label>
+        <select id="act">
+          <option value="1.375">Train 2–3× a week, desk job</option>
+          <option value="1.55" selected>Train 3–5× a week, 7–10k steps</option>
+          <option value="1.725">Train 6× a week or physical job</option>
+        </select>
+      </div>
+    </form>
+    <div class="out" aria-live="polite">
+      <div class="k">Your daily target</div>
+      <div class="big"><span id="kc">2,950</span><small>kcal</small></div>
+      <div class="macros">
+        <div><b id="pr">144g</b><span>Protein</span></div>
+        <div><b id="ft">82g</b><span>Fat</span></div>
+        <div><b id="cb">409g</b><span>Carbs</span></div>
+      </div>
+      <div class="bar3"><i id="bp" style="background:#e9a83b"></i><i id="bf" style="background:#8a6a35"></i><i id="bc" style="background:#4a3a1f"></i></div>
+      <p>An estimate to start from. Chapter 8 shows how to check your scale weight for two weeks and adjust, plus two fully worked examples.</p>
+      <a class="btn buy" style="margin-top:22px" href="https://gumroad.com/checkout?product=cqoqg&amp;quantity=1">Get the full method <span class="arr">→</span></a>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="eyebrow rv">Who it's for</div>
+  <h2 class="rv d1">Built for <em>real</em> schedules</h2>
+  <div class="who">
+    <div class="rv d1"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg></div><h3>Beginners</h3><p>Start right and skip years of trial and error. Every term is explained.</p></div>
+    <div class="rv d2"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></div><h3>Stuck lifters</h3><p>Stalled for months? Get a structured, progressive plan with clear deloads.</p></div>
+    <div class="rv d3"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>Busy people</h3><p>Only 3 days a week? There's a full plan built for that.</p></div>
+    <div class="rv d4"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5V21h16"/></svg></div><h3>The curious</h3><p>Understand why a method works, backed by 22 published studies.</p></div>
+  </div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="offer rv">
+    <div>
+      <div class="eyebrow">Everything you get</div>
+      <h2 style="font-size:clamp(34px,4.4vw,52px)">One book. <em>The whole system.</em></h2>
+      <ul>
+        <li>104-page PDF (A4), readable on any device</li>
+        <li>12-week program in 3 versions: 3, 4 and 5 days</li>
+        <li>40+ exercise breakdowns with photos and swaps</li>
+        <li>Step-by-step calorie and macro method + meal plans</li>
+        <li>5 printable trackers: workouts, progress, food, check-ins, measurements</li>
+        <li>Instant download after purchase</li>
+      </ul>
+      <div class="buyrow">
+        <a class="btn buy" href="https://gumroad.com/checkout?product=cqoqg&amp;quantity=1">Get instant access <span class="arr">→</span></a>
+        <div class="price"><strong>$29.99</strong><span>One-time payment</span></div>
+      </div>
+    </div>
+    <img src="assets/book_760x720.png" alt="The Strength Code ebook" width="760" height="720" loading="lazy">
+  </div>
+</div></section>
+
+<section id="faq" style="padding-top:20px"><div class="wrap" style="max-width:840px">
+  <div class="eyebrow rv">FAQ</div>
+  <h2 class="rv d1">Questions</h2>
+  <details class="rv"><summary>Do I need a gym?</summary><p>A gym makes progressive overload easiest. The principles also work with dumbbells and bands, and the exercise library includes swaps for every movement.</p></details>
+  <details class="rv"><summary>I'm a complete beginner. Is this too advanced?</summary><p>No. Start with the Quick-Start page and the 3-day version. Every term is explained, and there's a glossary at the back.</p></details>
+  <details class="rv"><summary>Is this for men or women?</summary><p>Both. The training works the same way, and the nutrition chapter includes a fully worked example for a man and for a woman.</p></details>
+  <details class="rv"><summary>Is it a physical book?</summary><p>No, it's a digital PDF (104 pages, A4). You get it instantly after purchase and can print the tracker pages.</p></details>
+  <details class="rv"><summary>Does it include a diet plan?</summary><p>It teaches you to calculate your own calories and macros and gives sample meal days, food tables and meal-prep systems. It isn't a one-size-fits-all diet.</p></details>
+  <details class="rv"><summary>How do I get the book after paying?</summary><p>Checkout is handled by Gumroad. Right after payment you get a download link on screen and by email.</p></details>
+</div></section>
+
+<section class="final center"><div class="wrap">
+  <div class="eyebrow rv">Start today</div>
+  <h2 class="rv d1">Stop guessing.<br><em>Start training.</em></h2>
+  <p class="lead rv d2" style="margin-bottom:36px">104 pages · 12-week program · 40+ exercises · nutrition math · 5 printable trackers</p>
+  <a class="btn buy rv d3" href="https://gumroad.com/checkout?product=cqoqg&amp;quantity=1">Get it for $29.99 <span class="arr">→</span></a>
+  <p class="note rv d4" style="justify-content:center">Secure checkout by Gumroad · Instant PDF download</p>
+</div></section>
+
+<footer><div class="wrap">
+  <div><div class="logo">The <b>Strength</b> Code</div><p style="margin-top:8px">© 2026 · Written by WARRIOR.</p></div>
+  <p>Disclaimer: this guide is educational and is not medical advice. Check with a qualified health professional before starting a new training or nutrition program, especially if you have an injury or a medical condition.</p>
+</div></footer>
+
+<div class="mbar" id="mbar"><div><strong>$29.99</strong><small>104-page PDF · instant</small></div><a class="btn buy" href="https://gumroad.com/checkout?product=cqoqg&amp;quantity=1">Get the book</a></div>
+<div class="lb" id="lb" role="dialog" aria-label="Page preview"><button aria-label="Close">×</button><img alt=""></div>
+
+<script>
+(function(){
+  var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  // nav background
+  var nav=document.getElementById('nav');
+  function onScroll(){nav.classList.toggle('solid',scrollY>30)}
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  // reveal + counters
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window&&!reduce){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);if(e.target.classList.contains('stats'))count(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    els.forEach(function(el){io.observe(el)});
+  }else{els.forEach(function(el){el.classList.add('in')})}
+  function count(box){box.querySelectorAll('b[data-n]').forEach(function(b){var n=+b.dataset.n,s=b.dataset.s||'',t0=null;function step(t){if(!t0)t0=t;var p=Math.min((t-t0)/1200,1);b.textContent=Math.round(n*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(step)}requestAnimationFrame(step)})}
+  // mobile buy bar
+  var bar=document.getElementById('mbar'),hero=document.querySelector('.hero'),fin=document.querySelector('.final');
+  if('IntersectionObserver' in window){var vis={h:true,f:false};var o2=new IntersectionObserver(function(es){es.forEach(function(e){vis[e.target===hero?'h':'f']=e.isIntersecting});bar.classList.toggle('show',!vis.h&&!vis.f)});o2.observe(hero);o2.observe(fin)}
+  // lightbox
+  var lb=document.getElementById('lb'),lbi=lb.querySelector('img');
+  document.querySelectorAll('.gal figure').forEach(function(f){f.tabIndex=0;function open(){lbi.src=f.dataset.full;lbi.alt=f.querySelector('img').alt;lb.classList.add('on')}f.addEventListener('click',open);f.addEventListener('keydown',function(e){if(e.key==='Enter')open()})});
+  lb.addEventListener('click',function(){lb.classList.remove('on')});
+  addEventListener('keydown',function(e){if(e.key==='Escape')lb.classList.remove('on')});
+  // macro calculator (Mifflin-St Jeor, method from Chapter 8)
+  var f=document.getElementById('cf');
+  function v(id){return parseFloat(document.getElementById(id).value)||0}
+  function fmt(n){return Math.round(n).toLocaleString('en-US')}
+  function calc(){
+    var g=f.goal.value,sex=f.sex.value,imp=f.u.value==='imp';
+    document.getElementById('himp').hidden=!imp;document.getElementById('hmet').hidden=imp;
+    document.getElementById('wl').textContent=imp?'Weight (lb)':'Weight (kg)';
+    var kg=imp?v('w')*0.4536:v('w'),cm=imp?(v('hft')*12+v('hin'))*2.54:v('hcm'),age=v('age');
+    if(kg<30||cm<120||age<14)return;
+    var bmr=10*kg+6.25*cm-5*age+(sex==='m'?5:-161),tdee=bmr*v('act');
+    var kcal=g==='bulk'?tdee*1.10:g==='cut'?tdee*0.80:tdee;
+    kcal=Math.round(kcal/50)*50;
+    var p=kg*(g==='cut'?2.2:2.0),fat=kcal*0.25/9,carb=Math.max(0,(kcal-p*4-fat*9)/4);
+    document.getElementById('kc').textContent=fmt(kcal);
+    document.getElementById('pr').textContent=fmt(p)+'g';document.getElementById('ft').textContent=fmt(fat)+'g';document.getElementById('cb').textContent=fmt(carb)+'g';
+    var tp=p*4/kcal*100,tf=25,tc=100-tp-tf;
+    document.getElementById('bp').style.width=tp+'%';document.getElementById('bf').style.width=tf+'%';document.getElementById('bc').style.width=Math.max(0,tc)+'%';
+  }
+  f.addEventListener('input',calc);f.addEventListener('change',calc);
+  f.u.forEach&&[].forEach.call(f.querySelectorAll('input[name=u]'),function(r){r.addEventListener('change',function(){
+    var imp=f.u.value==='imp',w=document.getElementById('w');
+    if(imp){w.value=Math.round(v('w')/0.4536);var t=v('hcm')/2.54;document.getElementById('hft').value=Math.floor(t/12);document.getElementById('hin').value=Math.round(t%12)}
+    else{w.value=Math.round(v('w')*0.4536);document.getElementById('hcm').value=Math.round((v('hft')*12+v('hin'))*2.54)}
+    calc()})});
+  calc();
+})();
+</script>
+</body>
+</html>
